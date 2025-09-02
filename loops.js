@@ -5,17 +5,21 @@ for (let i = 7; i <= 34; i++) {
 let y=1
 while(y>=100){
     console.log(y)
-    y++
+    y+=2
 }
 
 function displaymessage (){
-    console .log("welcome to java script")
+    console.log("welcome to javascript")
 }
-function calculateArea =(3.14, radius) {
-    return pi * (radius ** 2);
+function calculateArea(radius) {
+    let pi=3.14
+    return pi* (radius ** 2);
 }
-let result = calculateArea(3.14, 7);
-console.log(result);
+let result = calculateArea(7);
+console.log(result)
 
-let answer=get averange value(12,2,4)
+function averangevalue(a, b, c) {
+    return (a + b + c) / 3;
+}
+let answer = averangevalue(12, 2, 4);
 console.log(answer)
